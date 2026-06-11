@@ -1,0 +1,44 @@
+#bg-video{
+width:100vw;
+height: 100vh;
+top:0;
+left:0;
+object-fit: cover;
+z-index: -1;
+position: fixed;
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+}
+.hero{
+    color:brown;
+    font-size: larger;
+    font-family: 'Times New Roman', Times, serif;
+    display:flex;
+    text-align: center;
+}
+.hero h1{
+position:absolute;
+z-index:7;
+text-shadow: 3px 3px 24px black;
+ margin-top: 280px;
+ margin-left: 420px;
+ font-weight: bolder;
+ font-size: 60px;
+ text-decoration: solid;
+}
+.hero img{
+    width:40px;
+    border-color: brown;
+    height:40px;
+}
+.hero button{
+color:white;
+background-color:brown;
+width:150px;
+height: 50px ;
+margin-left: 690px;
+margin-top: 380px;
+border-radius: 8px;
+border-color: white;
+}
